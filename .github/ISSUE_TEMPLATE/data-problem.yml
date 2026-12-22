@@ -8,7 +8,7 @@ body:
     attributes:
       label: Dataset
       description: The dataset uid or the link to its page on the website.
-      placeholder: https://spatialdata-db-web.pages.dev/datasets/...
+      placeholder: https://www.spatialdata-db.com/datasets/...
     validations:
       required: true
   - type: textarea
