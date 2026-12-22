@@ -1,6 +1,6 @@
 # SpatialData-DB feedback
 
-This repository collects feedback and data reports for [SpatialData-DB](https://spatialdata-db-web.pages.dev/), a catalog of spatial omics datasets that you can load as SpatialData objects. It holds no code. The Python client lives in [spatialdata-db-client](https://github.com/theislab/spatialdata-db-client), and its docs are at [spatialdata-db.readthedocs.io](https://spatialdata-db.readthedocs.io/en/latest/).
+This repository collects feedback and data reports for [SpatialData-DB](https://www.spatialdata-db.com/), a catalog of spatial omics datasets that you can load as SpatialData objects. It holds no code. The Python client lives in [spatialdata-db-client](https://github.com/theislab/spatialdata-db-client), and its docs are at [spatialdata-db.readthedocs.io](https://spatialdata-db.readthedocs.io/en/latest/).
 
 SpatialData-DB is in an early alpha, so datasets and features are still being added and things can change.
 

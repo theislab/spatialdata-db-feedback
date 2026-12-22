@@ -1,7 +1,7 @@
 blank_issues_enabled: true
 contact_links:
   - name: SpatialData-DB website
-    url: https://spatialdata-db-web.pages.dev/
+    url: https://www.spatialdata-db.com/
     about: Browse the catalog and the dataset pages.
   - name: Python client docs
     url: https://spatialdata-db.readthedocs.io/en/latest/
